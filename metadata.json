@@ -1,0 +1,6 @@
+{
+  "name": "Dream Properties BD",
+  "description": "Premium real estate marketing and flat listing platform in Bangladesh connecting buyers with verified apartments across Dhaka and beyond.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
